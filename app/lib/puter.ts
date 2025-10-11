@@ -470,7 +470,7 @@ interface PuterUser {
     email?: string;
 }
 
-interface FSItem {
+export interface FSItem {
     name: string;
     path: string;
     type: 'file' | 'directory';
